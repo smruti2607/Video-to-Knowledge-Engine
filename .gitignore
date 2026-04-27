@@ -8,6 +8,8 @@ __pycache__/
 .env.*
 !.env.example
 .streamlit/secrets.toml
+.streamlit/secrets.toml.*
+.streamlit/*.save
 *.pem
 *.key
 *.p12
