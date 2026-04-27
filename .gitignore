@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pycache/
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+credentials.json
+
+# Local app/output noise
+.streamlit/cache/
+*.log
